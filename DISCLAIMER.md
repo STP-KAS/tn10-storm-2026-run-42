@@ -1,11 +1,20 @@
 # Disclaimer
 
-> **Experimental. We are just trying this.**
->
-> This is our own TN10 testing, on our own machines and nodes. We test, we write down what we think we saw, and that is the whole product. A number here is not the truth. A chart is not the truth. Any other sentence that sounds sure of itself is not the truth either. Do not count any of it as a claim.
+**Experimental only. Not a product.**
 
-**Experimental. Not advice.** This repo is a Kaspa **Testnet-10** pre-run. It is **pre-run 42** of the Wednesday 11 Nov 2026 neuron. It is not that neuron. It is not Tuesday 10 Nov 2026. It is not pre-run 1 through 41, and it does not edit their repos. tKAS has no value. Nothing here is a mainnet result, a fee to copy, or a product. Never share a seed. Do not use wallet integrations from this GitHub.
+Someone posts a Kaspa GitHub link and says it shipped. Open the link.
 
-**Certainty labels:** **A** = measured on TN10 and in the linked files. **B** = same node code, so it probably applies elsewhere, but not tested there. **C** = opinion or guess.
+Does it show a proposal, a development branch, a release, or an activation announcement?
 
-This pre-run has not sent when this page was written. A file here does not arm Wednesday and does not arm Tuesday.
+Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
+
+Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit. Kasware, Kastle, and any in-page inject here are withdrawn. Do not clone them. Do not install them. Pay with a QR code, a `kaspa:` URI, or paste a txid. Never a seed.
+
+## Standard GitHub disclaimer
+
+Standard disclaimer. This GitHub, not the topic above.
+
+Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+
+Intern at https://sixpack.wtf/  
+X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
